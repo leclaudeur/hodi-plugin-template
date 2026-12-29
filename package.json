@@ -15,18 +15,18 @@
   "devDependencies": {
     "@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
     "@eslint/js": "^9.39.5",
-    "@hodi-app/plugin-sdk": "^1.0.0-beta.7",
+    "@hodi-app/plugin-sdk": "^1.0.0-beta.8",
     "@types/express": "^5.0.6",
-    "@types/node": "^24.19.4",
-    "@types/react": "^19.3.3",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
     "eslint": "^9.39.5",
-    "eslint-plugin-import-x": "^4.19.0",
+    "eslint-plugin-import-x": "^4.20.4",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-sonarjs": "^4.2.3",
-    "globals": "^17.15.0",
-    "prettier": "^3.10.2",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.74.0"
+    "typescript-eslint": "^8.77.0"
   },
   "overrides": {
     "minimatch": "^11.0.5"
